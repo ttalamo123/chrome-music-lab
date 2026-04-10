@@ -15,7 +15,7 @@
     "file-loader": "*",
     "html-loader": "*",
     "imports-loader": "^0.6.5",
-    "node-sass": "^3.4.2",
+    "node-sass": "^9.0.0",
     "raw-loader": "*",
     "sass-loader": "^2.0.1",
     "soundfont-player": "^0.4.0",
